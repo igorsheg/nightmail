@@ -211,7 +211,7 @@ button.ui-input:focus:not(:focus-visible) { border-color: var(--color-transparen
 .ui-table-scroll.ui-table--two-line { --table-row-height: var(--row-height-two-line); }
 .ui-table { --row-split: 0px; --cell-radius-y: var(--radius-xs); width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 0; text-align: left; font-size: var(--text-md); line-height: var(--leading-md); font-variant-numeric: tabular-nums; }
 /* Rows keep their height and nothing moves on hover; set a row's fill with background-color (the hairline is the cell's border). */
-.ui-table th { height: var(--table-head-height); padding: 0 var(--space-12); border: 0; background-color: var(--color-card); color: var(--color-faint); font-family: var(--font-body); font-size: var(--text-md); line-height: var(--leading-xs); font-weight: var(--font-weight-head); white-space: nowrap; user-select: none; }
+.ui-table th { height: var(--table-head-height); padding: 0 var(--space-12); border: 0; overflow: clip; background-color: var(--color-card); color: var(--color-faint); font-family: var(--font-body); font-size: var(--text-md); line-height: var(--leading-xs); font-weight: var(--font-weight-head); white-space: nowrap; user-select: none; }
 /* Collapse the empty header so no dead 30px void sits above the empty state; minRows tables fold --table-head-height into .ui-table-empty to match TableSkeleton for zero CLS. */
 .ui-table--empty thead { display: none; }
 .ui-table td { height: var(--table-row-height); padding: var(--space-4) var(--space-12); border-bottom: 1px solid var(--color-border-muted); background-color: var(--color-surface); vertical-align: middle; overflow-wrap: anywhere; }

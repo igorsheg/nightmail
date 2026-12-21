@@ -152,6 +152,9 @@ a.ov-kpi:focus-visible { background: var(--color-well-hover); text-decoration: n
 .ov-latest { display: flex; flex-direction: column; min-width: 0; margin-top: var(--space-12); }
 .ov-latest .ui-section-header { flex: none; flex-wrap: nowrap; height: 32px; margin: 0; padding: 0; }
 .ov-latest .ui-section-header h2 { color: var(--color-muted); font-size: var(--text-label); line-height: var(--leading-label); font-weight: var(--font-weight-medium); }
+/* Fixed columns (time 156, status 172, To · from 180, open 28) take 536px; keep room for Subject so it scrolls inside
+   .ui-table-scroll rather than collapsing below its header width on narrow columns. */
+.ov-table .ui-table { min-width: 660px; }
 .ov-table .ui-table :is(th, td):first-child { padding-left: var(--space-12); }
 /* None yet: one quiet sentence at the top of the list, in the rows' inset, as tall as its text; the room the list
    reserves under it is empty page (ui.css draws no box for an empty table). */
